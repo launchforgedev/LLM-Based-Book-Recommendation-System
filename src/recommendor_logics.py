@@ -20,7 +20,7 @@ books['large_thumbnail'] = np.where(
 ) 
 
 raw_documents = TextLoader('books_tagged_description.txt', encoding='utf-8').load()
-text_splitter = CharacterTextSplitter(chunk_size=0, chunk_overlap=0, separator='\n')
+text_splitter = CharacterTextSplitter(chunk_size=10, chunk_overlap=0, separator='\n')
 documents = text_splitter.split_documents(raw_documents)
 # embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-mpnet-base-v2")
 #embeddings = OpenAIEmbeddings
